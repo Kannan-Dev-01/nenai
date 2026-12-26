@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DEBUG ONLY. Exports the alarm receiver and the alarm screen so they can be driven from
+  adb during testing. The release manifest keeps both unexported — nothing outside Nenai
+  should be able to fire or dismiss a dose alarm.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <activity android:name="in.nenai.app.AlarmActivity"
+            android:exported="true" tools:replace="android:exported" />
+        <receiver android:name="in.nenai.app.AlarmReceiver"
+            android:exported="true" tools:replace="android:exported" />
+    </application>
+</manifest>

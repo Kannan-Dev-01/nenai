@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nenai_bg">#0D1218</color>
+    <color name="nenai_surface">#1C2733</color>
+    <color name="nenai_fg">#E8EEF4</color>
+    <color name="nenai_dim">#93A2B2</color>
+    <color name="nenai_accent">#F0A830</color>
+    <color name="nenai_accent_ink">#20160A</color>
+
+    <string name="taken">I\'ve taken it</string>
+    <string name="snooze_minutes">Snooze %1$d minutes</string>
+    <string name="ringing_until_answered">Ringing — it won\'t stop until you answer</string>
+    <string name="ringing_for">Ringing — for %1$d more minutes</string>
+    <string name="ringing_stopped">Stopped ringing — still waiting for you</string>
+    <string name="word_taken">Taken</string>
+    <string name="word_snooze">Snooze %1$d min</string>
+    <string name="swipe_hint">Drag right to confirm you took it · left to snooze</string>
+</resources>

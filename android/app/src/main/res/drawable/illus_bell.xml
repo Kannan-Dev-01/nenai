@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The same haloes with a bell, for daily-activity reminders. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="200dp"
+    android:viewportWidth="200" android:viewportHeight="200">
+    <path android:pathData="M6,100 A94,94 0 1,1 194,100 A94,94 0 1,1 6,100 Z"
+        android:strokeColor="#F0A830" android:strokeWidth="2" android:strokeAlpha="0.16" />
+    <path android:pathData="M24,100 A76,76 0 1,1 176,100 A76,76 0 1,1 24,100 Z"
+        android:strokeColor="#F0A830" android:strokeWidth="2" android:strokeAlpha="0.30" />
+    <path android:pathData="M44,100 A56,56 0 1,1 156,100 A56,56 0 1,1 44,100 Z"
+        android:fillColor="#F0A830" android:fillAlpha="0.10" />
+    <path android:pathData="M100,58 C85,58 75,70 75,85 L75,105 L65,120 L135,120 L125,105 L125,85 C125,70 115,58 100,58 Z"
+        android:fillColor="#F0A830" />
+    <path android:pathData="M90,128 A10,10 0 0,0 110,128 Z" android:fillColor="#F0A830" />
+    <path android:pathData="M96,48 a4,4 0 1,1 8,0 l0,10 l-8,0 Z" android:fillColor="#F0A830" />
+</vector>

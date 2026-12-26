@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A drop inside two haloes. Reads as "eye drop" at a glance, which is the point:
+     this is seen half-awake, often with one eye still recovering. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="200dp"
+    android:viewportWidth="200" android:viewportHeight="200">
+    <path android:pathData="M6,100 A94,94 0 1,1 194,100 A94,94 0 1,1 6,100 Z"
+        android:strokeColor="#F0A830" android:strokeWidth="2" android:strokeAlpha="0.16" />
+    <path android:pathData="M24,100 A76,76 0 1,1 176,100 A76,76 0 1,1 24,100 Z"
+        android:strokeColor="#F0A830" android:strokeWidth="2" android:strokeAlpha="0.30" />
+    <path android:pathData="M44,100 A56,56 0 1,1 156,100 A56,56 0 1,1 44,100 Z"
+        android:fillColor="#F0A830" android:fillAlpha="0.10" />
+    <path android:pathData="M100,60 C100,60 72,94 72,112 A28,28 0 1,0 128,112 C128,94 100,60 100,60 Z"
+        android:fillColor="#F0A830" />
+    <path android:pathData="M88,108 m-7,0 a7,9 0 1,0 14,0 a7,9 0 1,0 -14,0 Z"
+        android:fillColor="#FFFFFF" android:fillAlpha="0.38" />
+</vector>
